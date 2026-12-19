@@ -1,0 +1,148 @@
+
+<___Document DocApp="SEMulator3D" DocBuildTag="" DocType="vstat" DocVersion="13.1.0.0">
+
+  <___Properties isEnable="true">
+    <modelFile ___text=""/>
+  </___Properties>
+
+  <___Parser UUID="a8aab0fe-55bd-49b7-ab4a-10272249c7de" ___Name="Variables" ___Type="VariableRoot"/>
+
+  <___DocumentTree UUID="6a0a617e-b252-4d18-ae99-01cec02ffb35" ___Name="" ___Type="AnalyticsRoot" isExpanded="true">
+    <___Item UUID="909b391a-ebbe-42dd-88f9-dbecf4472f3f" ___Name="Analytics Workflow Setup1" ___Type="DOESetup">
+      <___Properties isEnable="true">
+        <workflow ___activeMember="identifyParameters ">
+          <identifyParameters isEnable="true">
+            <designMethod ___activeMember="fullFactorial ">
+              <fullFactorial isEnable="true"/>
+              <dsd isEnable="true"/>
+              <monteCarlo isEnable="true">
+                <numberOfRuns ___expression="" ___lastKnownValue="nan.0" ___unitConversionExpr="" ___unitName="nounit"/>
+                <distribution ___activeMember="uniform"/>
+              </monteCarlo>
+            </designMethod>
+          </identifyParameters>
+          <deckCalibration isEnable="true">
+            <designMethod ___activeMember="fullFactorial ">
+              <fullFactorial isEnable="true"/>
+              <monteCarlo isEnable="true">
+                <numberOfRuns ___expression="200" ___lastKnownValue="200.0" ___unitConversionExpr="" ___unitName="nounit"/>
+                <distribution ___activeMember="uniform"/>
+              </monteCarlo>
+            </designMethod>
+          </deckCalibration>
+          <deckOptimization isEnable="true">
+            <designMethod ___activeMember="monteCarlo ">
+              <monteCarlo isEnable="true">
+                <numberOfRuns ___expression="500" ___lastKnownValue="500.0" ___unitConversionExpr="" ___unitName="nounit"/>
+                <distribution ___activeMember="uniform"/>
+              </monteCarlo>
+            </designMethod>
+          </deckOptimization>
+        </workflow>
+      </___Properties>
+    </___Item>
+    <___Item UUID="bc6a8557-ef69-4c8b-9d1c-fc5df188c5cd" ___Name="Input Parameter Table1" ___Type="InputParameterTable" isExpanded="true">
+      <___Properties isEnable="true"/>
+    </___Item>
+    <___Item UUID="25d97b81-47b0-4e68-93bb-161edf4faa64" ___Name="DOE Run1" ___Type="DOERun">
+      <___Properties isEnable="true">
+        <expeditorComplete ___expression="false"/>
+      </___Properties>
+    </___Item>
+    <___Item UUID="0fc99480-7694-413d-b16e-251995cf2d50" ___Name="Measurement Target Table1" ___Type="Measurement Target Table" isExpanded="true">
+      <___Properties isEnable="true"/>
+    </___Item>
+    <___Item UUID="8541444a-3b42-4de9-a0f4-fdb56200601a" ___Name="Regression Setup1" ___Type="RegressionSetup">
+      <___Properties isEnable="true">
+        <mainFactorsOnly ___expression="false"/>
+        <advanced isEnable="false" showHeader="true">
+          <correlationCutoff ___expression="0.9" ___lastKnownValue="0.9" ___unitConversionExpr="" ___unitName="nounit" readonly="true"/>
+          <stepwiseAlphaForEnter ___expression="0.05" ___lastKnownValue="0.05" ___unitConversionExpr="" ___unitName="nounit" readonly="true"/>
+          <stepwiseAlphaForLeave ___expression="0.1" ___lastKnownValue="0.1" ___unitConversionExpr="" ___unitName="nounit" readonly="true"/>
+          <outlierCutoff ___expression="3" ___lastKnownValue="3.0" ___unitConversionExpr="" ___unitName="nounit" readonly="true"/>
+        </advanced>
+      </___Properties>
+    </___Item>
+    <___Item UUID="445beec0-e2e3-419d-9d17-b6c3e7067341" ___Name="Outlier Container1" ___Type="OutlierContainer">
+      <___Properties isEnable="true"/>
+      <___Item UUID="4d88b198-3b52-4a12-b9fb-84cacf3665f6" ___Name="Outlier Table1" ___Type="OutlierTable" isExpanded="true">
+        <___Properties isEnable="true"/>
+      </___Item>
+      <___Item UUID="77c9e0fc-88e4-49bd-8155-52b36e7bc8cd" ___Name="VA Data Table1" ___Type="VADataTable">
+        <___Properties isEnable="true"/>
+      </___Item>
+    </___Item>
+    <___Item UUID="133f9746-7f6c-4a3d-ab55-0ce2987809ef" ___Name="RegressionContainerGroup1" ___Type="RegressionContainerGroup">
+      <___Properties isEnable="true"/>
+      <___Item UUID="476684bd-8b32-457a-b90a-914ed0281640" ___Name="Regression Results Group1" ___Type="RegressionResultsGroup">
+        <___Properties isEnable="true"/>
+      </___Item>
+      <___Item UUID="45b04efd-63d5-4fd4-9a3f-1ab5319158c9" ___Name="SensitivityAnalysisGroup1" ___Type="SensitivityAnalysisGroup">
+        <___Properties isEnable="true"/>
+      </___Item>
+    </___Item>
+    <___Item UUID="fcd0af03-6500-447d-b103-05bf424eb40e" ___Name="Calibration Setup1" ___Type="CalibSetup">
+      <___Properties VersionNumber="13.1.0.0" isEnable="true">
+        <optimization ___activeMember="indirectOptimization ">
+          <directOptimization isEnable="true">
+            <numberOfBuilds ___expression="500" ___lastKnownValue="500.0" ___unitConversionExpr="" ___unitName="nounit"/>
+            <numberOfGenerations ___expression="10" ___lastKnownValue="10.0" ___unitConversionExpr="" ___unitName="nounit"/>
+          </directOptimization>
+          <indirectOptimization isEnable="true">
+            <scoringFunction ___expression="true"/>
+            <advanced isEnable="false" showHeader="true">
+              <numberOfTrials ___expression="10" ___lastKnownValue="10.0" ___unitConversionExpr="" ___unitName="nounit" readonly="true"/>
+              <numberOfIterations ___expression="100" ___lastKnownValue="100.0" ___unitConversionExpr="" ___unitName="nounit" readonly="true"/>
+              <tolerance ___expression="1e-6" ___lastKnownValue="1e-06" ___unitConversionExpr="" ___unitName="nounit" readonly="true"/>
+            </advanced>
+          </indirectOptimization>
+        </optimization>
+      </___Properties>
+    </___Item>
+    <___Item UUID="8bcfd2c5-59f3-4379-ba0f-f78ed3fc0372" ___Name="CalibMetrologyContainer1" ___Type="CalibMetrologyContainer">
+      <___Properties isEnable="true"/>
+      <___Item UUID="d781d7c9-c742-43ec-8b33-0c8dc3a137aa" ___Name="Calib Metrology Targets1" ___Type="CalibMetrologyTargets" isExpanded="true">
+        <___Properties isEnable="true"/>
+      </___Item>
+      <___Item UUID="0509abf0-58d6-48c7-ab08-12fcf03056bb" ___Name="Calib Metrology Targets2" ___Type="CalibMetrologyTargets">
+        <___Properties isEnable="true"/>
+      </___Item>
+    </___Item>
+    <___Item UUID="c4e08169-d648-4bd4-bae1-d22d305006b2" ___Name="Parameter Bounds1" ___Type="CalibParamBounds" isExpanded="true">
+      <___Properties isEnable="true"/>
+    </___Item>
+    <___Item UUID="842d5e8f-27be-43be-94e9-86dc14d90cd5" ___Name="Calibration Run1" ___Type="CalibRun">
+      <___Properties isEnable="true">
+        <runComplete ___expression="false"/>
+      </___Properties>
+    </___Item>
+    <___Item UUID="3ea4c70b-ecea-4a33-811e-4749d6f22b32" ___Name="CalibResultsContainer1" ___Type="CalibResultsContainer">
+      <___Properties isEnable="true"/>
+      <___Item UUID="510aa3ec-9d0f-4290-a44f-d2f561ca95f3" ___Name="Calibration Results1" ___Type="CalibrationResultsGroup">
+        <___Properties isEnable="true"/>
+      </___Item>
+      <___Item UUID="6c56f74f-4456-4a67-85b3-4515e2145eac" ___Name="Dir Calibration Results1" ___Type="DirCalibResultsGroup">
+        <___Properties isEnable="true"/>
+      </___Item>
+    </___Item>
+    <___Item UUID="d1009558-32be-48f4-90f6-c822c28c33f1" ___Name="Optim Metrology Targets1" ___Type="OptimizMetrologyTargets" isExpanded="true">
+      <___Properties isEnable="true"/>
+    </___Item>
+    <___Item UUID="1e53bfd4-a09a-4de3-a6b5-74be250ce75c" ___Name="Parameter Sensitivity1" ___Type="ParameterSensitivity">
+      <___Properties isEnable="true"/>
+    </___Item>
+    <___Item UUID="c1598703-edb0-45e0-9154-d2062919b310" ___Name="YMExchange Container1" ___Type="YMExchangeContainer">
+      <___Properties isEnable="true"/>
+      <___Item UUID="8397b46d-669d-4586-a233-2cfe917d209f" ___Name="YMTarget Table1" ___Type="YMTargetTable">
+        <___Properties isEnable="true"/>
+      </___Item>
+      <___Item UUID="97f0ce00-f3eb-44e7-8048-e5a5a85443e4" ___Name="YMTargetDiagramTable1" ___Type="YMTargetDiagramTable">
+        <___Properties isEnable="true"/>
+      </___Item>
+      <___Item UUID="e3bbc8ad-f4d1-4d8c-a3ce-f43078e669f4" ___Name="YMInput Table1" ___Type="YMInputTable">
+        <___Properties isEnable="true"/>
+      </___Item>
+    </___Item>
+  </___DocumentTree>
+
+</___Document>

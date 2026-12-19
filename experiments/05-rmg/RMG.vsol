@@ -1,0 +1,14 @@
+
+<___Document DocApp="SEMulator3D" DocBuildTag="" DocType="vsol" DocVersion="13.1.0.0">
+
+  <___Configuration><![CDATA[]]></___Configuration>
+
+  <___Properties isEnable="true">
+    <zam_assembly RelativeFileName="./New Model Document" ___text="" readonly="true"/>
+  </___Properties>
+
+  <___Parser UUID="95a80410-b10f-4347-900a-012647d0d002" ___Name="Variables" ___Type="VariableRoot"/>
+
+  <___DocumentTree UUID="9d35823a-7380-466a-8471-fd1c740b1f3c" ___Name="" ___Type="SolutionDocumentRoot"/>
+
+</___Document>
